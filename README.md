@@ -1,7 +1,8 @@
 # STARLAB 
 ## A small controls library for automatically pairing MIMO systems 
+Based on the normalized RGA (NRGA) pairing method by Fatehi and Shariati [[1]](#references).
+
 ![PyPI version](https://img.shields.io/pypi/v/starlab)
-![Python versions](https://img.shields.io/pypi/pyversions/starlab)
 ![License](https://img.shields.io/pypi/l/starlab)
 
 [![Downloads](https://static.pepy.tech/badge/starlab)](https://pepy.tech/project/starlab)
@@ -50,3 +51,7 @@ print(RGA)
 NRGA=system.NRGA
 print(NRGA)
 ```
+
+# References
+
+[1] A. Fatehi and A. Shariati, "Automatic Pairing of MIMO Plants Using Normalized RGA," in *Proc. 2007 Mediterranean Conference on Control & Automation (MED)*, Athens, Greece, July 27–29, 2007.
