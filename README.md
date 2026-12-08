@@ -1,11 +1,11 @@
-# WOLFRAM 
+# STARLAB 
 ## A small controls library for automatically pairing MIMO systems 
-![PyPI version](https://img.shields.io/pypi/v/wolfram)
-![Python versions](https://img.shields.io/pypi/pyversions/wolfram)
-![License](https://img.shields.io/pypi/l/wolfram)
+![PyPI version](https://img.shields.io/pypi/v/starlab)
+![Python versions](https://img.shields.io/pypi/pyversions/starlab)
+![License](https://img.shields.io/pypi/l/starlab)
 
-[![Downloads](https://static.pepy.tech/badge/wolfram)](https://pepy.tech/project/wolfram)
-[![PyPI Downloads](https://img.shields.io/pypi/dm/wolfram)](https://pypi.org/project/wolfram/)
+[![Downloads](https://static.pepy.tech/badge/starlab)](https://pepy.tech/project/starlab)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/starlab)](https://pypi.org/project/starlab/)
 
 [![Docs](https://img.shields.io/badge/docs-online-blue)](https://kongsbach.com)
 
@@ -15,16 +15,16 @@
 # Installation
 
 ```bash
-pip install wolfram
+pip install starlab
 ```
-See the [example notebook](https://github.com/Emil-Kongsbach/wolfram/blob/main/example.ipynb) for a full walkthrough.
+See the [example notebook](https://github.com/Emil-Kongsbach/starlab/blob/main/example.ipynb) for a full walkthrough.
 
 # Automatic Pairing of MIMO systems
 > [!NOTE]
 > `G` must be a square, non-singular gain matrix.
 
 ```python
-from wolfram import MIMO
+from starlab import MIMO
 import numpy as np
 
 # 6x6, steady-state gains example

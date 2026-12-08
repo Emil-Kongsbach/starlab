@@ -4,5 +4,5 @@
 !README.md
 !pyproject.toml
 !LICENSE
-!wolfram/
-!wolfram/*.py
+!starlab/
+!starlab/*.py
