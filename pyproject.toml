@@ -1,20 +1,45 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "nrga-pairing"
-version = "0.1.0"
-description = "Automatic input/output pairing of MIMO systems using the normalized RGA (Fatehi & Shariati, 2007)"
+name = "wolfram"
+version = "1.0.0"
+description = "Automatic input/output pairing of MIMO systems using the normalized RGA"
 readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Emil Kongsbach", email = "emil.cheme@gmail.com" },  
+]
 requires-python = ">=3.9"
 dependencies = [
     "numpy",
     "scipy",
 ]
+keywords = ["control", "MIMO", "RGA", "NRGA", "pairing", "process control"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+]
 
 [project.optional-dependencies]
 notebook = ["jupyter"]
 
-[tool.setuptools]
-py-modules = ["main"]
+[project.urls]
+Homepage = "https://github.com/Emil-Kongsbach/wolfram"
+Source = "https://github.com/Emil-Kongsbach/wolfram"
+Issues = "https://github.com/Emil-Kongsbach/wolfram/issues"
+Documentation = "https://kongsbach.com"
+
+[tool.setuptools.packages.find]
+include = ["wolfram*"]

@@ -1,11 +1,11 @@
 # WOLFRAM 
-## A small controls library for automatically paring MIMO systems 
+## A small controls library for automatically pairing MIMO systems 
 ![PyPI version](https://img.shields.io/pypi/v/wolfram)
 ![Python versions](https://img.shields.io/pypi/pyversions/wolfram)
 ![License](https://img.shields.io/pypi/l/wolfram)
 
-[![Downloads](https://static.pepy.tech/badge/HSPiT)](https://pepy.tech/project/PACKAGE-NAME)
-[![PyPI Downloads](https://img.shields.io/pypi/dm/hspit)](https://pypi.org/project/wolfram/)
+[![Downloads](https://static.pepy.tech/badge/wolfram)](https://pepy.tech/project/wolfram)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/wolfram)](https://pypi.org/project/wolfram/)
 
 [![Docs](https://img.shields.io/badge/docs-online-blue)](https://kongsbach.com)
 
@@ -17,7 +17,7 @@
 ```bash
 pip install wolfram
 ```
-See the [example notebook](https://github.com/<user>/<repo>/blob/main/example.ipynb) for a full walkthrough.
+See the [example notebook](https://github.com/Emil-Kongsbach/wolfram/blob/main/example.ipynb) for a full walkthrough.
 
 # Automatic Pairing of MIMO systems
 > [!NOTE]
