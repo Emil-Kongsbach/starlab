@@ -1,0 +1,7 @@
+*
+!.gitignore
+!example.ipynb
+!README.md
+!pyproject.toml
+!__init__.py
+!main.py

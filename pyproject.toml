@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nrga-pairing"
+version = "0.1.0"
+description = "Automatic input/output pairing of MIMO systems using the normalized RGA (Fatehi & Shariati, 2007)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyter"]
+
+[tool.setuptools]
+py-modules = ["main"]
