@@ -1,5 +1,6 @@
 # STARLAB 
 ## A small controls library for automatically pairing MIMO systems 
+Automatic input/output pairing for MIMO control systems using the relative gain array (RGA) and normalized RGA (NRGA).
 Based on the normalized RGA (NRGA) pairing method by Fatehi and Shariati [[1]](#references).
 
 ![PyPI version](https://img.shields.io/pypi/v/starlab)
@@ -19,7 +20,10 @@ Based on the normalized RGA (NRGA) pairing method by Fatehi and Shariati [[1]](#
 pip install starlab
 ```
 See the [example notebook](https://github.com/Emil-Kongsbach/starlab/blob/main/example.ipynb) for a full walkthrough.
-
+### Dependencies
+- Python >= 3.9
+- [NumPy](https://numpy.org/)
+- [SciPy](https://scipy.org/)
 # Automatic Pairing of MIMO systems
 > [!NOTE]
 > `G` must be a square, non-singular gain matrix.
